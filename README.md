@@ -1,6 +1,6 @@
-Hi, I'm Eugene Bacolod 👋
+# Hi, I'm Eugene Bacolod 
 
-BS Information Systems Graduate | Aspiring Software Developer
+### BS Information Systems Graduate | Aspiring Software Developer
 
 I'm a BS Information Systems graduate transitioning into the IT industry, with a growing interest in software development and technology.
 
@@ -8,45 +8,45 @@ I enjoy learning new technologies and building practical applications through ha
 
 My goal is to continuously improve my technical skills and develop software solutions that solve real-world problems.
 
-🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-Programming Languages
+**Programming Languages**
 - Python
 - C#
 
-Backend Development
+**Backend Development**
 - Flask
 - REST API (Learning)
 
-Database Management
+**Database Management**
 - MySQL
 - SQL
 
-Frontend Development
+**Frontend Development**
 - HTML
 - CSS
 - JavaScript
 
-Development Tools
+**Development Tools**
 - Visual Studio
 - Visual Studio Code
 - Git
 - GitHub
 
-🚀 Projects
+## 🚀 Projects
 
-1. Employee Information System
+### 1. Employee Information System
 - Developed using C#, SQL, and Visual Studio.
 - Implemented user login and authentication.
 - Supports employee information management.
 - Includes CRUD operations (Create, Read, Update, Delete) and employee search.
 
-2. Wardrobe Productivity Monitoring System
+### 2. Wardrobe Productivity Monitoring System
 - A practical software project focused on workplace productivity monitoring.
 - Developing with Python, Flask, MySQL, and Bootstrap.
 - Designed to manage tasks, monitor productivity, and generate reports.
 
-📚 Currently Learning
+## 📚 Currently Learning
 
 - Python Programming
 - Backend Development
@@ -56,10 +56,10 @@ Development Tools
 - Cloud Computing
 - Software Engineering
 
-🎯 Career Goals
+## 🎯 Career Goals
 
 I'm looking for opportunities to grow in the IT industry, apply my Information Systems background, gain practical experience, and contribute to meaningful technology projects.
 
-📫 Connect With Me
+## 📫 Connect With Me
 
 - GitHub: [bacolodeug1997-droid](https://github.com/bacolodeug1997-droid)
