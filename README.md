@@ -10,24 +10,24 @@ My goal is to continuously improve my technical skills and develop software solu
 
 🛠️ Technical Skills
 
-Programming Languages**
+Programming Languages
 - Python
 - C#
 
-Backend Development**
+Backend Development
 - Flask
 - REST API (Learning)
 
-Database Management**
+Database Management
 - MySQL
 - SQL
 
-Frontend Development**
+Frontend Development
 - HTML
 - CSS
 - JavaScript
 
-Development Tools**
+Development Tools
 - Visual Studio
 - Visual Studio Code
 - Git
@@ -35,13 +35,13 @@ Development Tools**
 
 🚀 Projects
 
-1. Employee Information System**
+1. Employee Information System
 - Developed using C#, SQL, and Visual Studio.
 - Implemented user login and authentication.
 - Supports employee information management.
 - Includes CRUD operations (Create, Read, Update, Delete) and employee search.
 
-2. Wardrobe Productivity Monitoring System**
+2. Wardrobe Productivity Monitoring System
 - A practical software project focused on workplace productivity monitoring.
 - Developing with Python, Flask, MySQL, and Bootstrap.
 - Designed to manage tasks, monitor productivity, and generate reports.
@@ -60,6 +60,6 @@ Development Tools**
 
 I'm looking for opportunities to grow in the IT industry, apply my Information Systems background, gain practical experience, and contribute to meaningful technology projects.
 
-### 📫 Connect With Me
+📫 Connect With Me
 
 - GitHub: [bacolodeug1997-droid](https://github.com/bacolodeug1997-droid)
